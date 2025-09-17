@@ -1,0 +1,2 @@
+# AppEscola
+Sistema Gerenciamento Escolar
